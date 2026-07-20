@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "useremail": "Meghana",
+      "password": "Meghana",
+      "id": "982-S4NafQ8"
+    }
+  ],
+  "mobiles": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
