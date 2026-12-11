@@ -1,1 +1,2 @@
-learning github API GET, PUT,POST,PATCH, DELETE requests
+This is the updated version of file content
+               Learning github API  and how to use GET, PUT,POST,PATCH, DELETE requests
